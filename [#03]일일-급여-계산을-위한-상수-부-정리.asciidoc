@@ -1,7 +1,6 @@
 # Attendance, 일일 근무 정보
 
-[frame=none]
-[cols="*.>m"]
+[cols="1h,2l,4s,4m"]
 |===
 | 상수명 | 설명 | 값
 | START_TIME_AND_END_TIME_IS_SAME_ERROR_MESSAGE  | 출근 시간과 퇴근 시간이 동일한 경우 반환하는 에러 메세지 | 출근시간과 퇴근시간은 같을 수 없습니다.
