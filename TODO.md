@@ -17,6 +17,16 @@ TimeTable, 추가 근무 시작/종료 시간
 TimeTables, 추가 근무 목록 일급 컬렉션 
 - private List<TimeTable> elements
 
+야간 근무 타입이 필요한지 고민
+```java
+public enum NightShiftType {
+    CONTINUOUS,
+    NOT_CONTINUOUS,
+    NONE
+}
+
+```
+
 ---
 ## 연관관계 설정
 
