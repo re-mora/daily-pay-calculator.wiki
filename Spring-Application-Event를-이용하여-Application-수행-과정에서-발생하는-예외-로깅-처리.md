@@ -3,6 +3,8 @@ Application
 Spring의 ApplicationEvent를 이용하여 로직 처리 과정에서 개발자가 Throw한 BusinessException이 발생 하는 경우
 오류 원인 파악을 위한 로깅 부로의 Event 발행
 
+Event 수신 부는 어떤 요청에서 어떤 예외가 발생하였는지, 예외 발생 코드는 어디인지를 확인할 수 있도록 예외와 요청 객체에서 필요한 정보를 추출하여 로깅
+
 ExceptionAdvice.java
 ```java
     private final ApplicationEventPublisher applicationEventPublisher;
